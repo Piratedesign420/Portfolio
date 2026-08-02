@@ -32,7 +32,7 @@ export default function HomePage() {
 			/>
 			<div className="pointer-events-none fixed inset-0 z-10 flex h-screen items-center justify-center px-3 text-center text-white mix-blend-exclusion">
 				<h1 className="font-serif text-4xl tracking-tight md:text-7xl">
-					<span className="italic">Pirate</span>
+					<span className="italic"></span>
 				</h1>
 			</div>
 		</main>
